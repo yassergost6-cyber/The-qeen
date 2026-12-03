@@ -1,0 +1,6 @@
+{
+  "name": "Hiba cristal",
+  "description": "منصة Hiba cristal للتجميل والماكياج وتكوين المتدربات بإشراف الآنسة زيان صفاء سهام",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
